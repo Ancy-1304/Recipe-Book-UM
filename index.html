@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Recipe Book</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🍽️ My Recipe Book</h1>
+
+    <div class="form-section">
+      <h2>Add a New Recipe</h2>
+      <form id="recipeForm">
+        <input type="text" id="name" placeholder="Recipe Name" required />
+        <textarea id="ingredients" placeholder="Ingredients (comma separated)" required></textarea>
+        <textarea id="steps" placeholder="Preparation Steps" required></textarea>
+        <input type="file" id="image" accept="image/*" required />
+        <button type="submit">Add Recipe</button>
+      </form>
+    </div>
+
+    <div class="search-section">
+      <input type="text" id="searchInput" placeholder="Search recipes..." />
+      <button id="searchButton" type="button">🔍</button>
+    </div>
+
+    <div class="recipe-list" id="recipeList"></div>
+  </div>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal()">×</span>
+      <h2 id="modalTitle"></h2>
+      <img id="modalImage" />
+      <h4>Ingredients:</h4>
+      <ul id="modalIngredients"></ul>
+      <h4>Preparation:</h4>
+      <p id="modalSteps"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
